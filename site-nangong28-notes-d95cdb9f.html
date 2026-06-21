@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>南宫28 · 记一次回访</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: #fafaf9;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Helvetica Neue", sans-serif;
+      color: #1c1917;
+      line-height: 1.7;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 2.5rem 1.25rem 3rem;
+      min-height: 100vh;
+    }
+
+    .page {
+      max-width: 680px;
+      width: 100%;
+    }
+
+    /* 开篇短句 —— 像旧书翻开 */
+    .opening {
+      margin-bottom: 2.8rem;
+      border-left: 3px solid #d6d3d1;
+      padding-left: 1.2rem;
+    }
+
+    .opening p {
+      font-size: 1.3rem;
+      font-weight: 360;
+      letter-spacing: 0.01em;
+      color: #292524;
+    }
+
+    .opening .small-note {
+      font-size: 0.85rem;
+      color: #a8a29e;
+      margin-top: 0.4rem;
+    }
+
+    h1 {
+      font-size: 2.1rem;
+      font-weight: 450;
+      letter-spacing: -0.01em;
+      margin: 0 0 0.25rem 0;
+      color: #1c1917;
+    }
+
+    .subhead {
+      font-size: 1rem;
+      color: #78716c;
+      margin-bottom: 2.5rem;
+      border-bottom: 1px solid #e7e5e4;
+      padding-bottom: 1.5rem;
+    }
+
+    /* 承接段落 */
+    .narrative {
+      margin-bottom: 2.8rem;
+    }
+
+    .narrative p {
+      margin-bottom: 1.4rem;
+      font-size: 1rem;
+      color: #292524;
+    }
+
+    .narrative p:last-child {
+      margin-bottom: 0;
+    }
+
+    .narrative a {
+      color: #1c1917;
+      text-decoration: underline;
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+      text-decoration-color: #c7b9b1;
+      transition: text-decoration-color 0.2s;
+    }
+
+    .narrative a:hover {
+      text-decoration-color: #1c1917;
+    }
+
+    /* 特点列表 —— 克制，无图标，仅文字 */
+    .traits {
+      margin: 2.5rem 0 2.8rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .traits li {
+      padding: 0.75rem 0 0.75rem 1.5rem;
+      position: relative;
+      border-bottom: 1px solid #e7e5e4;
+      color: #44403c;
+      font-size: 0.975rem;
+    }
+
+    .traits li:last-child {
+      border-bottom: none;
+    }
+
+    .traits li::before {
+      content: "·";
+      position: absolute;
+      left: 0.2rem;
+      color: #bcaba2;
+      font-weight: 500;
+    }
+
+    /* 温和结尾 */
+    .closing {
+      margin-top: 2.2rem;
+      padding-top: 1.8rem;
+      border-top: 1px solid #e7e5e4;
+      font-size: 0.95rem;
+      color: #57534e;
+    }
+
+    .closing p {
+      margin-bottom: 0.5rem;
+    }
+
+    .closing p:last-child {
+      margin-bottom: 0;
+      font-size: 0.88rem;
+      color: #a8a29e;
+    }
+
+    /* FAQ 摘要 (极简) */
+    .faq-note {
+      margin: 2.8rem 0 1.5rem;
+      background: #f5f4f1;
+      padding: 1.2rem 1.5rem;
+      border-radius: 0;
+    }
+
+    .faq-note summary {
+      font-weight: 430;
+      cursor: pointer;
+      color: #292524;
+      font-size: 0.95rem;
+      list-style: none;
+      display: inline-block;
+    }
+
+    .faq-note summary::-webkit-details-marker {
+      display: none;
+    }
+
+    .faq-note summary:hover {
+      color: #78716c;
+    }
+
+    .faq-note .faq-content {
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+      color: #57534e;
+      line-height: 1.6;
+    }
+
+    .faq-note .faq-content p {
+      margin-bottom: 0.5rem;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #e7e5e4;
+      margin: 2.8rem 0 0.2rem;
+    }
+
+    .footer-meta {
+      font-size: 0.8rem;
+      color: #a8a29e;
+      margin-top: 2rem;
+    }
+
+    /* 响应式 */
+    @media (max-width: 480px) {
+      body {
+        padding: 1.8rem 1rem 2.5rem;
+      }
+      .opening p {
+        font-size: 1.1rem;
+      }
+      h1 {
+        font-size: 1.7rem;
+      }
+      .traits li {
+        padding-left: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+
+    <div class="opening">
+      <p>有些地方，来过一次，便知道还会再回来。</p>
+      <div class="small-note">—— 一次安静的再访记录</div>
+    </div>
+
+    <h1>南宫28</h1>
+    <div class="subhead">一处常被重新想起的角落</div>
+
+    <div class="narrative">
+      <p>
+        几周前偶然打开过 <a href="https://site-nangong28.com">南宫28</a>，那时只是匆匆浏览，随手收藏在一个叫“待细看”的文件夹里。后来清理书签，好几次看到这个名字，却总被别的事情岔开。直到今天下午，窗外光线温和，才又点开那个收藏夹。页面加载的几秒钟里，我忽然觉得，一个网站能被反复记起，总归是有它的道理。
+      </p>
+      <p>
+        第二次看，感受和第一次很不一样。少了最初的陌生感，多了一些从容。慢慢翻看各处，发现它的结构其实很清晰，内容也保持着一致的语调——没有多余的装饰，也没有刻意的热闹。这种老派而稳定的气质，在如今浮躁的信息流里，反倒显得珍贵。
+      </p>
+      <p>
+        于是我想，或许应该把这种持续的注意力写下来。不是为了推荐，而是记录一种真实的浏览体验：你收藏了一个地方，隔段时间再回来，依然觉得值得坐下来多待一会儿。这样的网站不多，南宫28算一个。
+      </p>
+    </div>
+
+    <h2 style="font-weight:400; font-size:1.1rem; color:#44403c; margin-bottom:0.6rem;">一些反复访问后注意到的特点</h2>
+    <ul class="traits">
+      <li>页面始终干净，没有弹窗或强制关注，阅读节奏由自己控制</li>
+      <li>内容更新不频繁，但每次都有值得细读的段落，不是流水账</li>
+      <li>整体语气统一，既不过分亲切也不疏远，像一位说话有分寸的熟人</li>
+      <li>没有夸张的标语或诱导点击的按钮，信息呈现直接而克制</li>
+      <li>每一次回访，几乎都能发现上次遗漏的细节，这种惊喜很安静</li>
+    </ul>
+
+    <div class="closing">
+      <p>如果你也碰巧收藏过<a href="https://site-nangong28.com">南宫28</a>，不妨选一个不太忙的时段，重新点开它。或许你会和我一样，在熟悉的页面上读出不同的东西。</p>
+      <p>持续的关注，往往始于一次不经意的回访。</p>
+    </div>
+
+    <div class="faq-note">
+      <details>
+        <summary>▸ 常见疑问摘要</summary>
+        <div class="faq-content">
+          <p><strong>问：</strong>网站主要关于什么？<br>
+          <strong>答：</strong>南宫28是一个内容型站点，涵盖阅读、记录与思考类文章，整体风格偏静。</p>
+          <p><strong>问：</strong>适合什么人群？<br>
+          <strong>答：</strong>适合喜欢慢阅读、不追求信息轰炸、愿意反复咀嚼文字的人。</p>
+          <p><strong>问：</strong>是否需要注册？<br>
+          <strong>答：</strong>不需要。直接访问即可浏览全部内容，没有会员墙。</p>
+        </div>
+      </details>
+    </div>
+
+    <hr>
+    <div class="footer-meta">回访记录 · 写于一个安静的下午</div>
+  </div>
+</body>
+</html>
